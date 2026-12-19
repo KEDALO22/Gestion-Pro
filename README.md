@@ -12,7 +12,7 @@ Application web de gestion pour petits commerces (MVP pédagogique).
 - **Rapports** : graphiques (CA/bénéfice, catégories), top produits, gestion des dépenses
 
 ## Stack
-0128073039
+
 - React + TypeScript + Vite
 - React Router
 - Recharts
